@@ -1,4 +1,4 @@
-* [マニュアル.pdf](https://github.com/nigameme/manual2/raw/master/%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB.pdf)
+* [PDFはこちら](https://github.com/nigameme/manual2/raw/master/%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB.pdf)
 
 ## 各部名称
 ![](https://i.imgur.com/O4Wsafn.jpg)
